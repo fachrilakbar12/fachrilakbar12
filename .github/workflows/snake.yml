@@ -5,6 +5,9 @@ on:
     - cron: "0 0 * * *" # Berjalan otomatis setiap tengah malam
   workflow_dispatch: # Tombol manual untuk menjalankan aksi
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
